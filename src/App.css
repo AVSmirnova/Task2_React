@@ -1,0 +1,15 @@
+.button-form {
+    padding: 1.125rem 2.5rem;
+    align-items: flex-start;
+    background: #2c363f;
+    color: #f2f5ea;
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+    letter-spacing: .15rem;
+    text-transform: uppercase;
+    height: fit-content;
+    margin: 400px -396px 0px 0px;
+
+}
